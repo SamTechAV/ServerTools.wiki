@@ -30,7 +30,6 @@
 - [Data Storage](Data-Storage)
 
 ## Development
-- [API Documentation](API-Documentation)
 - [Contributing](Contributing)
 
 ## Support
