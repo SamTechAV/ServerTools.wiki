@@ -183,6 +183,7 @@ afk:
 
 ## Storage Files
 
+#These Files are automatically generated and configured by the plugin
 ### economy.yml
 
 Stores player balance information:
