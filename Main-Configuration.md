@@ -193,7 +193,7 @@ Configure AFK settings and messages.
 After modifying the `config.yml` file:
 
 1. Save the file.
-2. Use the command `/servertools reload` in-game or from the console.
+2. Use the command `/reload confirm` in-game or from the console.
 3. If the reload command doesn't work, restart your server to ensure all changes take effect.
 
 Remember to use YAML syntax correctly, maintaining proper indentation and avoiding tab characters. It's recommended to use a YAML validator to check your configuration file for syntax errors before applying changes to your server.
